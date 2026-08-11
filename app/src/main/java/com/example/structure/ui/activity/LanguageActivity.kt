@@ -115,7 +115,6 @@ class LanguageActivity : BaseActivity(), View.OnClickListener {
     @RequiresPermission(Manifest.permission.ACCESS_NETWORK_STATE)
     private fun getLanguageListApi() {
         if (Util.isOnline(this)) {
-
             userViewModel.getLanguageListApi(this)
         } else {
             msgDialog(Pref.getStringValue(Constants.LanguageLabel.LBL_CHECK_INTERNET,getString(R.string.check_internet)))
@@ -125,7 +124,6 @@ class LanguageActivity : BaseActivity(), View.OnClickListener {
     @RequiresPermission(Manifest.permission.ACCESS_NETWORK_STATE)
     private fun getLanguageLabelApi() {
         if (Util.isOnline(this)) {
-
             userViewModel.getLanguageLabelApi(this)
         } else {
             msgDialog(Pref.getStringValue(Constants.LanguageLabel.LBL_CHECK_INTERNET,getString(R.string.check_internet)))
