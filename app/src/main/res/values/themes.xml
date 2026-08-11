@@ -1,9 +1,62 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
+<resources>
     <!-- Base application theme. -->
-    <style name="Base.Theme.Structure" parent="Theme.Material3.DayNight.NoActionBar">
+    <style name="Base.Theme.Structure" parent="Theme.Material3.Light.NoActionBar">
         <!-- Customize your light theme here. -->
         <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorSecondary">@color/colorPrimary</item>
+
+        <item name="android:statusBarColor">@color/colorBlack</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="android:windowTranslucentNavigation">false</item>
     </style>
 
     <style name="Theme.Structure" parent="Base.Theme.Structure" />
+
+
+    <style name="TextParentStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:textColor">@color/colorBlack</item>
+        <item name="android:textSize">@dimen/_12sdp</item>
+        <item name="android:gravity">start|center_vertical</item>
+        <item name="android:fontFamily">@font/matter_regular</item>
+        <item name="android:lineSpacingExtra">@dimen/_3sdp</item>
+        <item name="android:textColorHint">@color/colorBlack</item>
+        <item name="android:textDirection">locale</item>
+    </style>
+
+
+    <!-- Medium White -->
+    <style name="Text16MediumWhite" parent="TextParentStyle">
+        <item name="android:textSize">@dimen/_16sdp</item>
+        <item name="fontFamily">@font/matter_medium</item>
+        <item name="android:textColor">@color/colorWhite</item>
+    </style>
+
+    <style name="Text12MediumWhite" parent="Text16MediumWhite">
+        <item name="android:textSize">@dimen/_12sdp</item>
+    </style>
+
+    <!-- Semi Bold Black -->
+    <style name="Text16SemiBoldBlack" parent="TextParentStyle">
+        <item name="android:textSize">@dimen/_16sdp</item>
+        <item name="fontFamily">@font/matter_semibold</item>
+        <item name="android:textColor">@color/colorBlack</item>
+    </style>
+
+    <style name="Text14SemiBoldBlack" parent="Text16SemiBoldBlack">
+        <item name="android:textSize">@dimen/_14sdp</item>
+    </style>
+
+
+    <!--    Message Dialog   -->
+    <style name="DialogMessageAnimation">
+        <item name="android:windowEnterAnimation">@anim/down_from_top</item>
+        <item name="android:windowExitAnimation">@anim/slide_up_current</item>
+    </style>
+
 </resources>

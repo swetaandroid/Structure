@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rlLanguageView"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tvLanguage"
+        style="@style/Text14SemiBoldBlack"
+        android:layout_width="@dimen/_150sdp"
+        android:layout_centerHorizontal="true"
+        android:gravity="center"
+        android:background="@drawable/dr_black_border_30"
+        android:paddingVertical="@dimen/_12sdp"
+        android:layout_marginVertical="@dimen/_5sdp"
+        tools:text="Language" />
+
+</RelativeLayout>
